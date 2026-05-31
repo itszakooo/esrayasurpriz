@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>esraam</title>
+
+<style>
+body{
+    margin:0;
+    background:#000;
+    color:#00ff00;
+    font-family:Consolas, monospace;
+    padding:20px;
+    overflow:hidden;
+}
+
+#terminal{
+    white-space:pre-line;
+    font-size:20px;
+}
+
+.final{
+    text-align:center;
+    margin-top:80px;
+    color:white;
+    display:none;
+}
+
+.final h1{
+    font-size:70px;
+    color:#ff4da6;
+    text-shadow:0 0 20px #ff4da6;
+}
+
+.final p{
+    font-size:24px;
+    line-height:1.8;
+}
+</style>
+</head>
+<body>
+
+<div id="terminal"></div>
+
+<div class="final" id="final">
+    <h1>ESRA ❤️</h1>
+
+    <p>
+        Target Found... <br><br>
+
+        Təbriklər qəşəng qız 🌸<br><br>
+
+        Bayramın mübüşş✨
+    </p>
+</div>
+
+<script>
+const lines = [
+"System Booting...",
+"Connecting...",
+"Loading Database...",
+"Searching Users...",
+"Searching: Esra",
+"Wait...",
+"Who is Esra?",
+"System ERROR",
+"SYSTEM ERROR",
+"ESRA NOT FOUND",
+"WAIT...",
+"Esra is my heart <3",
+"Match Found ✓",
+"Opening Message..."
+];
+
+let i = 0;
+const terminal = document.getElementById("terminal");
+
+function typeLine(){
+    if(i < lines.length){
+        terminal.innerHTML += lines[i] + "\\n";
+        i++;
+        setTimeout(typeLine,1000)
+        
+    }else{
+        setTimeout(()=>{
+            terminal.style.display="none";
+            document.getElementById("final").style.display="block";
+        },1000);
+    }
+}
+
+typeLine();
+</script>
+
+</body>
+</html>
